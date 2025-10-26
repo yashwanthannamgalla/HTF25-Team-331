@@ -1,0 +1,29 @@
+{
+    "users": [
+        {
+            "username": "owner",
+            "wallet": "0xOwnerAddress",
+            "role": "admin"
+        },
+        {
+            "username": "user1",
+            "wallet": "0xUser1Address",
+            "role": "user"
+        },
+        {
+            "username": "user2",
+            "wallet": "0xUser2Address",
+            "role": "user"
+        },
+        {
+            "username": "user3",
+            "wallet": "0xUser3Address",
+            "role": "user"
+        },
+        {
+            "username": "user4",
+            "wallet": "0xUser4Address",
+            "role": "user"
+        }
+    ]
+}
